@@ -107,7 +107,8 @@ a:hover {
 
   border-right: 1px solid var(--border);
 
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto;
 }
 
 .profile-content {
@@ -207,6 +208,18 @@ a:hover {
   line-height: 1.65;
 
   text-align: justify;
+}
+
+.profile-bio .group-title {
+  margin: 18px 0 8px;
+
+  text-align: center;
+}
+
+.profile-bio .course-list li {
+  flex-grow: 1;
+
+  text-align: center;
 }
 
 /* ---------------------------------------------------------
